@@ -1,0 +1,6 @@
+pdfplumber
+openai
+pandas
+pytesseract
+pdf2image
+pillow
