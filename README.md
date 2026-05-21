@@ -422,13 +422,30 @@ Try:
 - AI parsing
 - OCR support
 
-------------------------------------------------------------
-LICENSE
-------------------------------------------------------------
 
-MIT License
 
-You may use, modify, and distribute freely.
+# License
+
+## Non-Commercial License
+
+This project is provided for personal, educational, and non-commercial use only.
+
+You are NOT allowed to:
+
+- Sell this software
+- Use this software in commercial products
+- Monetize content generated directly with this software
+- Redistribute modified versions for commercial purposes
+
+Commercial use requires explicit written permission from the author.
+
+---
+
+# Disclaimer
+
+This software is provided "as is", without warranty of any kind.
+The author is not responsible for any damages or misuse resulting from the use of this software.
+
 
 ------------------------------------------------------------
 AUTHOR
@@ -436,14 +453,3 @@ AUTHOR
 
 GitHub:
 https://github.com/okbuo
-
-Repository:
-https://github.com/okbuo/iTaction
-
-------------------------------------------------------------
-DISCLAIMER
-------------------------------------------------------------
-
-This project is for educational and development purposes.
-
-Always verify extracted financial information before production use.
